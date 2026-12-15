@@ -8,6 +8,10 @@ Coleta (Match-V5, League-V4, Champion-Mastery-V4, Data Dragon) e engenharia de f
 A camada de acesso ao banco (`src/db/store.py`) **não está incluída**, então o código de
 coleta não roda sem ela. O schema está em `src/db/schema.sql`.
 
+## Dados
+As tabelas finais da monografia, anonimizadas, estão em [`dados/`](dados/README.md):
+a da Predição (47.848 partidas) e as do Perfilamento (2.849 combinações de jogador e função).
+
 ## Setup
 ```bash
 docker compose up -d

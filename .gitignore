@@ -16,3 +16,7 @@ data/
 # Artigos de referencia (PDFs autorais/grandes)
 referencias/*.pdf
 
+
+# Tabelas publicas anonimizadas da monografia
+!dados/
+!dados/*.parquet
